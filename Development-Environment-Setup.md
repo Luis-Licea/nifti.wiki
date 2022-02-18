@@ -8,7 +8,7 @@ This will create the `nifti` folder in the current folder.
 ## Required Software
 The website will be built using the following software:
 - Python
-- Django 
+- Django
 
 ## Python Setup
 Python version 3.8 or higher will be necessary for working with Django 4.0.2.
@@ -55,5 +55,3 @@ To deactivate on Windows and Linux.
 ```
 deactivate
 ```
-
-
