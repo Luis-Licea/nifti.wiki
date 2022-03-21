@@ -27,7 +27,8 @@ virtual environment will prevent conflicts between packages.
 | ------------------------------ | ------------------------------ | ------------------------------- |
 | Go to the Nifti project folder | `cd nifti`                     | `cd nifti`                      |
 | Install virtual environment    | `pip install virtualenv`       | `pip3 install virtualenv`       |
-| Create environment             | `virtualenv -p python env`     | `virtualenv -p python3 env`     |
+| Create environment             | `virtualenv -p python env`     | `python3 -m virtualenv env`     |
 | Activate virtual environment   | `env\Scripts\activate.bat`     | `source env/bin/activate`       |
+| Test if the env is clean       | `pip freeze`                   | `pip3 freeze`                   |
 | Install Django version 4.0.2   | `pip install django==4.0.2`    | `pip3 install django==4.0.2`    |
 | Deactivate virtual environment | `deactivate`                   | `deactivate`                    |
