@@ -32,4 +32,5 @@ virtual environment will prevent conflicts between packages.
 | Test if the env is clean       | `pip freeze`                         | `pip3 freeze`                         |
 | Install Django version 4.0.2   | `pip install django==4.0.2`          | `pip3 install django==4.0.2`          |
 | Install Rich Text Ed. v6.2.0   | `pip install django-ckeditor==6.2.0` | `pip3 install django-ckeditor==6.2.0` |
+| Install Pillow image manager   | `pip install Pillow==9.0.1`          | `pip3 install Pillow==9.0.1`          |
 | Deactivate virtual environment | `deactivate`                         | `deactivate`                          |
