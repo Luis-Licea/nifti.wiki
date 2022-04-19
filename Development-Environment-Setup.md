@@ -36,4 +36,5 @@ virtual environment will prevent conflicts between packages.
 | Install Pillow image manager       | `pip install django-crispy-forms==1.14.0` |
 | Calculate distance b/w coordinates | `pip install haversine`                   |
 | Get address coordinates            | `pip install geopy`                       |
+| Install numpy for sorting lists    | `pip install numpy`                       |
 | Deactivate virtual environment     | `deactivate`                              |
