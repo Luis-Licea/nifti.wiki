@@ -37,4 +37,5 @@ virtual environment will prevent conflicts between packages.
 | Calculate distance b/w coordinates | `pip install haversine`                   |
 | Get address coordinates            | `pip install geopy`                       |
 | Install numpy for sorting lists    | `pip install numpy`                       |
+| Install for login lockout of users | `pip install django-axes`                 |
 | Deactivate virtual environment     | `deactivate`                              |
