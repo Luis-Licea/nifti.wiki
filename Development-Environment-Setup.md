@@ -1,3 +1,4 @@
+# Development Environment Setup
 ## Cloning Repo
 The easiest way to start development is to clone the repo:
 ```
@@ -14,9 +15,10 @@ The website will be built using the following software:
 Python version 3.8 or higher will be necessary for working with Django 4.0.2.
 
 Check the currently installed version by running this on Windows:
-| Explanation | Windows            | Linux               |
-| ----------- | ------------------ | ------------------- |
-| Get version | `python --version` | `python3 --version` |
+
+| Explanation | Steps              |
+| ----------- | ------------------ |
+| Get version | `python --version` |
 
 ## Django Setup
 Before installing Django, it is necessary to setup a virtual environment. The
